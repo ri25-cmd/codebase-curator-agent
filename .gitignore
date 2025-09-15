@@ -1,0 +1,12 @@
+# Environment variables
+.env
+
+# Python virtual environment
+venv/
+
+# Temporary cloned repository
+cloned_repo/
+
+# Python cache files
+__pycache__/
+*.pyc

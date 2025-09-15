@@ -1,0 +1,11 @@
+# For Google Gemini API
+google-generativeai
+
+# For GitHub API interaction
+PyGithub
+
+# For running Git commands
+GitPython
+
+# For loading environment variables
+python-dotenv
